@@ -1,17 +1,13 @@
-# minimal-reproduction-template
-
-First, read the [Renovate minimal reproduction instructions](https://github.com/renovatebot/renovate/blob/main/docs/development/minimal-reproductions.md).
-
-Then replace the current `h1` with the Renovate Issue/Discussion number.
+# Renovate 20721 Reproduction
 
 ## Current behavior
 
-Explain the current behavior here.
+Renovate doesn't update `maven_install.json` when updating maven artifacts in `MODULE.bazel`
 
 ## Expected behavior
 
-Explain the expected behavior here.
+Renovate also runs `REPIN=1 bazel run @maven//:pin` to update `maven_install.json`
 
 ## Link to the Renovate issue or Discussion
 
-Put your link to the Renovate issue or Discussion here.
+<https://github.com/renovatebot/renovate/discussions/20721>
